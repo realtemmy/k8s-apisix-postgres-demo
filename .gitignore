@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+
+# Build output
+backend/dist/
+
+# Environment
+.env
